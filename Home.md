@@ -29,8 +29,8 @@ _note: did not know how to add an image of my drawing plan, so This is the inspi
 5. How will you implement continuous scrolling with the updating information feature
 * File stucture
  1. Javascript for data logic concerning weather/time/location 
- 2. background.js + html/css for background effects 
- 3. information.js will handle the logic for updating information background.js 
+ 2. background.js + index.html(html/css) for background effects 
+ 3. information.js will handle the logic for grabbing & updating information background.js 
 
 # Timeline
 1. Weather Feature 
