@@ -2,6 +2,9 @@ With Zone, users will be able to:
 
 * 
 * 
+* 
+* 
+* 
 Start, pause, and reset the game board
 Select squares to be alive in the initial state
 Choose from preset demo initial states
