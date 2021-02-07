@@ -15,16 +15,23 @@ Bonus: adding sound depending on the weather
 # Wire-Frame
 This app will consist of a continuous scrolling of a single-page, search bars for the weather, time around different worlds, nav links to my Github, my LinkedIn, and an About modal. The time will move forward or backward depending on the user's scrolls. This will also update the weather and the time shown on the page. A user will also be able to search for different weather around the world and save different times.
 
-![Wireframe](wireframe.cc/MbrkWk)
+https://wireframe.cc/MbrkWk
+
+_note: did not know how to add an image of my drawing plan, so This is the inspirational website http://shareyourgood.mccarthy.com/_
 ***
 # Architecture and Technologies
 * Vanilla JS, HTML, and CSS 
-* OpenWeatherMap (API), Auth = apiKey, HTTPs = Yes, CORS = Unknown
+* OpenWeatherMap or Metaweather or Weatherbit
 1. How will gain the correct data of weather for the user 
 2. How will you get the correct time for users. 
 3. How will you "re-render" the page to show the correct information based on the user's input of time or/and location
 4. How will you implement the world map feature
 5. How will you implement continuous scrolling with the updating information feature
+* File stucture
+ 1. Javascript for data logic concerning weather/time/location 
+ 2. background.js + html/css for background effects 
+ 3. information.js will handle the logic for updating information background.js 
+
 # Timeline
 1. Weather Feature 
 2. Clock Feature
