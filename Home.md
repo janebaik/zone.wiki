@@ -10,6 +10,10 @@ Welcome to the zone wiki!
 3. `User will be able to search for different timezones`. A user can also save temporarily that timezone. 
 4. `User will be able to search for different weather conditions` all over the world 
 
+# Wire-Frame
+This app will consist of a continuous scrolling of a single-page, search bars for the weather, time around different worlds, nav links to my Github, my LinkedIn, and an About modal. The time will move forward or backwards depending on the user's scrolls. This will also update the weather and the time shown on the page. A user will also be able to search for different weather around the world and save different times.
+
+Issues has image markdown
 ***
 
 
