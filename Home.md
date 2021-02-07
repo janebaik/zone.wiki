@@ -23,19 +23,25 @@ _note: did not know how to add an image of my drawing plan, so This is the inspi
 * Vanilla JS, HTML, and CSS 
 * OpenWeatherMap or Metaweather or Weatherbit
 1. How will gain the correct data of weather for the user 
+* Javascript and 3rd party API
 2. How will you get the correct time for users. 
-3. How will you "re-render" the page to show the correct information based on the user's input of time or/and location
+* Javascript
+3. How will you "re-render" the page to show the correct information based on the user's input of time or/and location and to match the background designs
+* Javascript and HTML/css
 4. How will you implement the world map feature
+* Javascript and HTML/css
 5. How will you implement continuous scrolling with the updating information feature
-* File stucture
- 1. Javascript for data logic concerning weather/time/location 
- 2. background.js + index.html(html/css) for background effects 
- 3. information.js will handle the logic for grabbing & updating information background.js 
+* Javascript and HTML/css
+ ### File structure
+ 1. background.js + index.html(html/css) for background effects 
+ 2. information.js will handle the logic for grabbing & updating information background.js 
 
+_Javascript for data logic concerning weather/time/location_ 
+_Javascript,HTML/CSS for dom manipulation & cool CSS features_
 # Timeline
-1. Weather Feature 
-2. Clock Feature
-3. Frontend design
+1. Weather Feature/Clock Feature with basic CSS styling
+2. Design of WorldMap
+3. Design of Page and DOM manipulation 
 ## Tables
 ### Functionality & MVP
 * What the app can do ( user will be able to ...)
