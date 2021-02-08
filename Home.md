@@ -6,7 +6,7 @@ Welcome to the zone wiki!
 
 # Functionality & MVP for more details
 1. `Telling users their weather (degree, cloud condition)` based on the current time and location of the user
-2. `Continuous scrolling effect`. As the user scrolls, the user will be able to see the upcoming changes in weather. **I am thinking the user can see up to a weekend in advance? Is this too short?** The background will also change depending on the time 
+2. `Continuous scrolling effect`. As the user scrolls, the background will fade from day and night. The app can go up to a week in advance. The background will also change depending on the time 
 3. `User will be able to search for different timezones`. A user can also save temporarily that timezone. 
 4. `User will be able to search for different weather conditions` all over the world 
 
@@ -14,6 +14,9 @@ Bonus: adding sound depending on the weather
 
 Bonus: adding car traffic stats
 
+Bonus: the earth will turn 
+
+Bonus: adding recommendations in activities 
 # Wire-Frame
 This app will consist of a continuous scrolling of a single-page, search bars for the weather, time around different worlds, nav links to my Github, my LinkedIn, and an About modal. The time will move forward or backward depending on the user's scrolls. This will also update the weather and the time shown on the page. A user will also be able to search for different weather around the world and save different times.
 
@@ -23,7 +26,7 @@ _note: did not know how to add an image of my drawing plan, so This is the inspi
 ***
 # Architecture and Technologies
 * Vanilla JS, HTML, and CSS 
-* OpenWeatherMap or Metaweather or Weatherbit
+* OpenWeatherMap
 1. How will gain the correct data of weather for the user 
 * Javascript and 3rd party API
 2. How will you get the correct time for users. 
